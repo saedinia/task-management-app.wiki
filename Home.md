@@ -4,7 +4,7 @@ Welcome to the task-management-app wiki!
 ## Table of Contents
 
 - [Setup Guide](Setup-Guide)
-- [Docker Configuration](Docker-Configuration)
+- [Symfony Configuration](Symfony-Configuration)
 - [Nginx Configuration](Nginx-Configuration)
 - [Testing](Testing)
 - [Project Management](Project-Management)
