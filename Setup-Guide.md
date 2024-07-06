@@ -36,7 +36,7 @@ This guide will help you set up and run the project using Docker.
 
 ## Docker Compose Configuration
 
-Below is the configuration for Docker Compose used in this project:
+Here is the updated `docker-compose.yml` configuration for the project:
 
 ```yaml
 services:
@@ -54,7 +54,7 @@ services:
     networks:
       - app-network
     environment:
-      - DATABASE_URL=postgresql://postgres:postgres@postgres:5432/symfony
+      - DATABASE_URL=postgresql://postgres:postgres@postgres:5432/task-management
 
   nextjs:
     build:
@@ -76,7 +76,7 @@ services:
     environment:
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: postgres
-      POSTGRES_DB: symfony
+      POSTGRES_DB: task-management
     ports:
       - "5432:5432"
     volumes:
