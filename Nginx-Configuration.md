@@ -44,4 +44,3 @@ server {
 ```
 
 Ensure that the nginx service in the docker-compose.yml file is configured to use this configuration file.
-
