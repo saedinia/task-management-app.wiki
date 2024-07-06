@@ -24,4 +24,13 @@ EXPOSE 3000
 CMD ["sh", "start.sh"]
 ```
 
+## start.sh
+```bash
+#!/bin/sh
 
+# Install dependencies
+npm install
+
+# Start the application
+npm run dev
+```
